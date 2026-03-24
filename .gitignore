@@ -1,0 +1,13 @@
+.env
+.env.*
+
+wordpress/wp-config.php
+wp-config.php
+
+wordpress/wp-content/uploads/
+
+mysql_data/
+redis_data/
+
+.DS_Store
+Thumbs.db
